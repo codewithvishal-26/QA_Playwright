@@ -2,9 +2,10 @@ const { test, expect } = require('@playwright/test');
 
 const BASE_URL = 'https://eventhub.rahulshettyacademy.com';
 
-// ---- Credentials (replace with your own test account) ----
-const EMAIL = 'vishalchandrabanshi26@gmail.com';
-const PASSWORD = 'Vishal@1';
+// ---- Credentials come from .env / GitHub Secrets ----
+require('dotenv').config();
+const EMAIL = process.env.EVENTHUB_EMAIL;
+const PASSWORD = process.env.EVENTHUB_PASSWORD;
 
 /**
  * Returns a future date/time string suitable for a `datetime-local` input,

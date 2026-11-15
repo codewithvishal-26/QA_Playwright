@@ -1,5 +1,5 @@
 {
-  "name": "playwrightautomation",
+  "name": "qa-playwright",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -14,7 +14,10 @@
     "allure:generate": "npx allure generate ./allure-results --clean",
     "allure:open": "npx allure open",
     "allure:report": "npm run allure:generate && npm run allure:open",
-    "cucumber:regression": "npx cucumber-js --tags \"@Regression\" --retry 1 --exit --format html:cucumber-report.html"
+    "test:ci": "npx playwright test --project=chromium",
+    "test:ts": "npx playwright test -c typescript-version/playwright.config.ts",
+    "cucumber:regression": "npx cucumber-js --tags \"@Regression\" --retry 1 --exit --format html:cucumber-report.html",
+    "cucumber:validation": "npx cucumber-js --tags \"@Validation\" --exit --format html:cucumber-report.html"
   },
   "keywords": [],
   "author": "",

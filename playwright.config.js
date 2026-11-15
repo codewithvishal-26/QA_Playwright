@@ -1,4 +1,5 @@
 // @ts-check
+require('dotenv').config();
 const { defineConfig, devices } = require('@playwright/test');
 
 module.exports = defineConfig({
@@ -14,7 +15,8 @@ module.exports = defineConfig({
   use: {
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
-    slowMo: 1000,
+    // slow motion only on your machine; CI runs at full speed
+    slowMo: process.env.CI ? 0 : 1000,
     ignoreHTTPSErrors: true,
     video: 'retain-on-failure',
   },

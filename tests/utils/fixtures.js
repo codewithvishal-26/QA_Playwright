@@ -1,9 +1,10 @@
 const base = require("@playwright/test");
+const TD = require('./testData');
 
 exports.customTest = base.test.extend({
    authenticatePage: async ({ page }, use) => {
-      const email = "testuser1787810623872@test.com";
-      const password = "Strong@123";
+      const email = TD.CLIENT_EMAIL;
+      const password = TD.CLIENT_PASSWORD;
 
       await page.goto("https://rahulshettyacademy.com/client");
       await page.locator("#userEmail").fill(email);

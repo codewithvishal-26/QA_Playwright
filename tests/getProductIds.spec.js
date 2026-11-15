@@ -1,4 +1,5 @@
 const { test, request } = require('@playwright/test');
+const TD = require('./utils/testData');
 
 test('Get product IDs', async () => {
   const apiContext = await request.newContext();
@@ -7,8 +8,8 @@ test('Get product IDs', async () => {
     "https://rahulshettyacademy.com/api/ecom/auth/login",
     {
       data: {
-        userEmail: "testuser1787810623872@test.com",
-        userPassword: "Strong@123"
+        userEmail: TD.CLIENT_EMAIL,
+        userPassword: TD.CLIENT_PASSWORD
       }
     }
   );

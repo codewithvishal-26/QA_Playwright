@@ -6,13 +6,13 @@ const API_URL = 'https://api.eventhub.rahulshettyacademy.com/api';
 
 // ---- Two dummy accounts (register these on EventHub first) ----
 const YAHOO_USER = {
-  email: process.env.YAHOO_EMAIL || 'yahoo.testuser@yahoo.com',
-  password: process.env.YAHOO_PASSWORD || 'YahooPass@123',
+  email: process.env.YAHOO_EMAIL,
+  password: process.env.YAHOO_PASSWORD,
 };
 
 const GMAIL_USER = {
-  email: process.env.GMAIL_EMAIL || 'gmail.testuser@gmail.com',
-  password: process.env.GMAIL_PASSWORD || 'GmailPass@123',
+  email: process.env.GMAIL_EMAIL,
+  password: process.env.GMAIL_PASSWORD,
 };
 
 /**

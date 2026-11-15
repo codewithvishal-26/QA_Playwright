@@ -1,9 +1,10 @@
 const { test, expect, request } = require('@playwright/test');
+const TD = require('./utils/testData');
 const { ApiUtils } = require('./utils/ApiUtils');
 
 const loginPayLoad = {
-  userEmail: "testuser1787810623872@test.com",
-  userPassword: "Strong@123"
+  userEmail: TD.CLIENT_EMAIL,
+  userPassword: TD.CLIENT_PASSWORD
 };
 
 const orderPayLoad = {

@@ -1,9 +1,10 @@
 const { test, expect } = require('@playwright/test');
+const TD = require('./utils/testData');
 
 
 test('@Webst Client App login', async ({ page }) => {
-    const email = "testuser1787810623872@test.com";
-    const password = "Strong@123";
+    const email = TD.CLIENT_EMAIL;
+    const password = TD.CLIENT_PASSWORD;
     const productName = 'ZARA COAT 3';
     const products = page.locator(".card-body");
 

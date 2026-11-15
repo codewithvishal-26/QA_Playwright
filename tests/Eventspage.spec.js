@@ -1,4 +1,4 @@
-const { test, expect } = require('./utils/Eventhubfixtures');
+const { test, expect } = require('./utils/Eventhubfixture');
 
 test('shows the events page directly, no login steps needed', async ({ authenticatedPage }) => {
   // No login code here at all — the fixture already handled it.

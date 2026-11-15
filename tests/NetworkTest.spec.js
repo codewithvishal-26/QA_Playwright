@@ -1,11 +1,12 @@
 const { test, expect } = require('@playwright/test');
+const TD = require('./utils/testData');
 
 test('@QW Security test request intercept', async ({ page }) => {
 
   // login and reach orders page
   await page.goto("https://rahulshettyacademy.com/client");
-  await page.locator("#userEmail").fill("testuser1787810623872@test.com");
-  await page.locator("#userPassword").type("Strong@123");
+  await page.locator("#userEmail").fill(TD.CLIENT_EMAIL);
+  await page.locator("#userPassword").type(TD.CLIENT_PASSWORD);
   await page.locator("[value='Login']").click();
   await page.waitForLoadState('networkidle');
   await page.locator(".card-body b").first().waitFor();
